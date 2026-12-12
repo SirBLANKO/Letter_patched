@@ -6,7 +6,7 @@
 
 **Impact:** Anyone can make the server print values it should keep private. A note of `{{ config.DESK_CODE }}` shows the desk code `LETTER-8830`, and `{{ config.SECRET_KEY }}` shows the app's secret key. Template injection like this can also be pushed further to run code on the server.
 
-**Live Demo:** ADD_YOUR_HOSTED_URL_HERE
+**Live Demo:** https://letter-patched.onrender.com
 
 ## Steps to reproduce:
 
@@ -119,7 +119,7 @@ Set these as the **Note** with any To and From.
 
 ## Hosted testing
 
-ADD_NOTES_FROM_TESTING_THE_HOSTED_SITE_HERE
+On the hosted patched site, setting a note of `{{ 7*7 }}` shows `{{ 7*7 }}` on the card instead of `49`. Notes of `{{ config.DESK_CODE }}` and `{{ config.SECRET_KEY }}` are also shown as plain text, so the desk code and secret key stay hidden. A normal thank-you note still sets as a card, and an empty note still shows the "required" message.
 
 ## Normal functionality checks:
 
