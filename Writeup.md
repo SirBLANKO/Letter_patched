@@ -121,7 +121,7 @@ Set these as the **Note** with any To and From.
 
 On the hosted patched site, setting a note of `{{ 7*7 }}` shows `{{ 7*7 }}` on the card instead of `49`. Notes of `{{ config.DESK_CODE }}` and `{{ config.SECRET_KEY }}` are also shown as plain text, so the desk code and secret key stay hidden. A normal thank-you note still sets as a card, and an empty note still shows the "required" message.
 
-## Normal functionality checks:
+## Normal functionality tests:
 
 | Test | Actual result |
 |---|---|
